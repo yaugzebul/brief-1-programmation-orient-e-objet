@@ -1,0 +1,21 @@
+# Fichiers de l'IDE (JetBrains, VSCode, etc.)
+# Ne doivent pas être partagés car ils dépendent de la configuration locale de chaque développeur.
+.idea/
+.vscode/
+
+# Fichiers du système d'exploitation (macOS, Windows)
+# Inutiles pour le projet.
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration sensibles
+# Contient les mots de passe de la base de données, à ne JAMAIS versionner !
+/config/database.php
+
+# Fichiers de logs
+# Générés par l'application, n'ont pas leur place dans le code source.
+*.log
+
+# Dépendances PHP (si tu utilises Composer plus tard)
+# Ces fichiers sont téléchargés automatiquement par Composer.
+/vendor/
